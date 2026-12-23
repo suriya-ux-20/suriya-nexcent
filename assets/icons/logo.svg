@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 39" fill="none" role="img" aria-label="Nexcent by Suriya Kumar logo">
+  <title>Nexcent by Suriya Kumar</title>
+  <g transform="translate(2,2)">
+    <polygon points="0,0 20,0 10,17.32" fill="#2E9E44" stroke="#2E9E44" stroke-width="1" stroke-linejoin="round" />
+    <polygon points="20,34.64 30,17.32 40,34.64" fill="#2E9E44" stroke="#2E9E44" stroke-width="1" stroke-linejoin="round" />
+    <path d="M 10,17.32 L 20,0 L 30,17.32 L 20,34.64 Z M 10,17.32 L 30,17.32" stroke="#1C262B" stroke-width="2.5" stroke-linejoin="round" />
+  </g>
+</svg>

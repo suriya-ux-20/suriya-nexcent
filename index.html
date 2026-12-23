@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nexcent by Suriya Kumar — A modern membership management platform built for organizations, national associations, and growing communities.">
+  <meta name="author" content="Suriya Kumar">
+  <meta name="keywords" content="membership management, community platform, associations, clubs, Suriya Kumar, Nexcent">
+  <meta name="theme-color" content="#2e9e44">
+  <meta property="og:title" content="Nexcent — Membership Management Platform | Suriya Kumar">
+  <meta property="og:description" content="Automate renewals, engage members, and track community growth with Nexcent, designed and developed by Suriya Kumar.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/hero-analytics.png">
+
+  <title>Nexcent — Membership Management Platform | Suriya Kumar</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Nexcent home">
+        <img src="assets/icons/logo.svg" alt="Nexcent logo by Suriya Kumar" width="34" height="30">
+        <span>Nexcent</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link is-active">Home</a>
+
+        <div class="nav-dropdown" data-dropdown>
+          <button type="button" class="nav-dropdown-trigger" aria-expanded="false" aria-controls="solutions-menu">
+            Solutions
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="nav-dropdown-menu" id="solutions-menu" role="menu">
+            <a href="#services" class="dropdown-item" role="menuitem">
+              <strong>Membership Organisations</strong>
+              <span>Automated renewals, tiers, and dues</span>
+            </a>
+            <a href="#features" class="dropdown-item" role="menuitem">
+              <strong>Onboarding Workflows</strong>
+              <span>Seamless digital member registration</span>
+            </a>
+            <a href="#insights" class="dropdown-item" role="menuitem">
+              <strong>Analytics &amp; Insights</strong>
+              <span>Real-time engagement and retention data</span>
+            </a>
+            <a href="#faq" class="dropdown-item" role="menuitem">
+              <strong>Common Questions</strong>
+              <span>Security, setup, and support details</span>
+            </a>
+          </div>
+        </div>
+
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#testimonials" class="nav-link">Testimonials</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch color theme" title="Toggle light/dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"></path>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+        <button type="button" class="btn btn--ghost btn--sm" data-open-auth="login">Login</button>
+        <button type="button" class="btn btn--primary btn--sm" data-open-auth="signup">Sign up</button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation menu">
+          <span class="menu-bars" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+    <div class="mobile-nav-panel">
+      <nav class="mobile-nav-links" aria-label="Mobile navigation">
+        <a href="index.html" class="is-active">Home</a>
+        <a href="#services">Solutions</a>
+        <a href="#features">Features</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#insights">Insights</a>
+        <a href="#faq">FAQ</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="mobile-nav-actions">
+        <button type="button" class="btn btn--secondary btn--full" data-open-auth="login">Login</button>
+        <button type="button" class="btn btn--primary btn--full" data-open-auth="signup">Sign up</button>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero Carousel Section -->
+    <section class="hero" id="home" aria-label="Featured highlights">
+      <div class="container">
+        <div class="hero-slider" id="hero-slider">
+          <!-- Slide 1 -->
+          <article class="hero-slide is-active" data-hero-slide>
+            <div>
+              <span class="eyebrow">Built by Suriya Kumar</span>
+              <h1 class="hero-title">
+                Lessons and insights <br>
+                <span class="text-primary">from 8 years</span>
+              </h1>
+              <p class="hero-description">
+                Manage memberships, automate renewals, and uncover real-time community analytics from one streamlined platform engineered for clarity and scale.
+              </p>
+              <div class="hero-actions">
+                <button type="button" class="btn btn--primary btn--lg" data-open-auth="signup">
+                  Get Started Free
+                  <svg class="arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+                <a href="contact.html#demo" class="btn btn--secondary btn--lg">Request a Demo</a>
+              </div>
+              <div class="hero-trust">
+                <span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  No credit card required
+                </span>
+                <span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Setup in under 10 minutes
+                </span>
+              </div>
+            </div>
+            <div class="hero-media">
+              <div class="hero-media-frame">
+                <img src="assets/images/hero-analytics.png" alt="Membership analytics dashboard showcasing growth charts and member activity" width="560" height="560">
+              </div>
+              <div class="hero-badge" aria-hidden="true">
+                <div class="hero-badge-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline><polyline points="16 7 22 7 22 13"></polyline></svg>
+                </div>
+                <div>
+                  <strong>+24.8% YoY</strong>
+                  <span>Average renewal growth</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 2 -->
+          <article class="hero-slide" data-hero-slide>
+            <div>
+              <span class="eyebrow">Automated Workflows</span>
+              <h2 class="hero-title">
+                Onboard members <br>
+                <span class="text-primary">without the chaos</span>
+              </h2>
+              <p class="hero-description">
+                Replace scattered spreadsheets and manual follow-ups with unified task checklists, instant invoicing, and automated welcome sequences tailored to every tier.
+              </p>
+              <div class="hero-actions">
+                <a href="#features" class="btn btn--primary btn--lg">
+                  Explore Features
+                  <svg class="arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </a>
+                <a href="about.html" class="btn btn--secondary btn--lg">Meet Suriya Kumar</a>
+              </div>
+              <div class="hero-trust">
+                <span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Automated renewal reminders
+                </span>
+                <span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Custom role permissions
+                </span>
+              </div>
+            </div>
+            <div class="hero-media">
+              <div class="hero-media-frame">
+                <img src="assets/images/feature-onboarding.png" alt="Mobile member onboarding workflow checklist" width="560" height="560">
+              </div>
+              <div class="hero-badge" aria-hidden="true">
+                <div class="hero-badge-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                </div>
+                <div>
+                  <strong>99.9% Uptime</strong>
+                  <span>Reliable member access</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 3 -->
+          <article class="hero-slide" data-hero-slide>
+            <div>
+              <span class="eyebrow">Connected Communities</span>
+              <h2 class="hero-title">
+                Turn insights into <br>
+                <span class="text-primary">lasting engagement</span>
+              </h2>
+              <p class="hero-description">
+                Monitor event registrations, club participation, and payment trends in real time—giving leadership teams clear metrics to make confident decisions.
+              </p>
+              <div class="hero-actions">
+                <a href="#insights" class="btn btn--primary btn--lg">
+                  Read Insights
+                  <svg class="arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </a>
+                <a href="contact.html" class="btn btn--secondary btn--lg">Talk to Us</a>
+              </div>
+              <div class="hero-trust">
+                <span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Exportable analytics reports
+                </span>
+                <span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Mobile-ready member portal
+                </span>
+              </div>
+            </div>
+            <div class="hero-media">
+              <div class="hero-media-frame">
+                <img src="assets/images/team-collaboration.png" alt="Community leaders collaborating over membership performance data" width="560" height="560">
+              </div>
+              <div class="hero-badge" aria-hidden="true">
+                <div class="hero-badge-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path></svg>
+                </div>
+                <div>
+                  <strong>2.2M+ Members</strong>
+                  <span>Connected across 46K clubs</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="hero-controls" aria-label="Hero slide controls">
+          <button type="button" class="slider-arrow" id="hero-prev" aria-label="Previous slide">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          </button>
+          <div class="slider-dots" role="tablist" aria-label="Choose slide">
+            <button type="button" class="slider-dot is-active" role="tab" aria-selected="true" aria-label="Slide 1" data-hero-dot="0"></button>
+            <button type="button" class="slider-dot" role="tab" aria-selected="false" aria-label="Slide 2" data-hero-dot="1"></button>
+            <button type="button" class="slider-dot" role="tab" aria-selected="false" aria-label="Slide 3" data-hero-dot="2"></button>
+          </div>
+          <button type="button" class="slider-arrow" id="hero-next" aria-label="Next slide">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><polyline points="9 18 15 12 9 6"></polyline></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clients Strip -->
+    <section class="section section--compact reveal" aria-labelledby="clients-title">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 36px;">
+          <h2 class="section-title" id="clients-title">Trusted by Growing Organizations</h2>
+          <p class="section-subtitle">Powering membership operations for forward-thinking teams and industry associations.</p>
+        </div>
+        <div class="clients-grid">
+          <div class="client-logo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20"></path><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+            <span>GlobalTech</span>
+          </div>
+          <div class="client-logo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+            <span>Stack</span>
+          </div>
+          <div class="client-logo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
+            <span>Hexa</span>
+          </div>
+          <div class="client-logo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="12 20 2 4 22 4 12 20"></polygon></svg>
+            <span>Pinnacle</span>
+          </div>
+          <div class="client-logo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"></circle></svg>
+            <span>Orbit</span>
+          </div>
+          <div class="client-logo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="4" y="4" width="16" height="16" rx="3"></rect></svg>
+            <span>Block</span>
+          </div>
+          <div class="client-logo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path><path d="m3.3 7 8.7 5 8.7-5"></path><path d="M12 22V12"></path></svg>
+            <span>Cube</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Solutions / Community Section -->
+    <section class="section reveal" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Solutions</span>
+          <h2 class="section-title" id="services-title">Manage your entire community in a single system</h2>
+          <p class="section-subtitle">Who is Nexcent designed for? Flexible workflows that adapt to every membership model.</p>
+        </div>
+
+        <div class="cards-grid-3">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+            </div>
+            <h3>Membership Organisations</h3>
+            <p>Full automation of membership renewals, tiered dues, digital receipts, and self-service member directories.</p>
+            <a href="contact.html?topic=membership" class="feature-card-link">Explore solution →</a>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"></rect><path d="M9 22v-4h6v4"></path><path d="M8 6h.01"></path><path d="M16 6h.01"></path><path d="M12 6h.01"></path><path d="M12 10h.01"></path><path d="M16 10h.01"></path><path d="M8 10h.01"></path></svg>
+            </div>
+            <h3>National Associations</h3>
+            <p>Coordinate regional chapters, governance approvals, annual conferences, and compliance reporting from one hub.</p>
+            <a href="contact.html?topic=association" class="feature-card-link">Explore solution →</a>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="22" x2="21" y2="22"></line><line x1="6" y1="18" x2="6" y2="11"></line><line x1="10" y1="18" x2="10" y2="11"></line><line x1="14" y1="18" x2="14" y2="11"></line><line x1="18" y1="18" x2="18" y2="11"></line><polygon points="12 2 20 7 4 7"></polygon></svg>
+            </div>
+            <h3>Clubs &amp; Groups</h3>
+            <p>Simplify event RSVPs, recurring dues, announcements, and attendance tracking for active local communities.</p>
+            <a href="contact.html?topic=clubs" class="feature-card-link">Explore solution →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature Split 1 -->
+    <section class="section section--compact reveal" id="features" aria-labelledby="feature-one-title">
+      <div class="container">
+        <div class="split">
+          <div class="split-media">
+            <img src="assets/images/feature-onboarding.png" alt="Illustration of a digital onboarding checklist on a mobile device" width="500" height="500" loading="lazy">
+          </div>
+          <div class="split-content">
+            <span class="eyebrow">Seamless Onboarding</span>
+            <h2 id="feature-one-title">Every step from signup to active member, automated</h2>
+            <p>
+              First impressions define retention. With guided onboarding checklists, automatic profile verification, and synced billing schedules, new members feel supported from the very first minute—while your team reclaims hours every week.
+            </p>
+            <ul class="check-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Automated welcome emails and step-by-step setup guides</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Real-time status tracking for approvals, dues, and renewals</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Zero duplicate entries with centralized member records</span>
+              </li>
+            </ul>
+            <div class="split-actions">
+              <a href="about.html" class="btn btn--primary">Learn How It Works</a>
+              <a href="contact.html#demo" class="btn btn--secondary">Book Walkthrough</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Metrics Section -->
+    <section class="section section--surface reveal" id="impact" aria-labelledby="metrics-title">
+      <div class="container">
+        <div class="metrics-layout">
+          <div class="metrics-intro">
+            <span class="eyebrow">Platform Impact</span>
+            <h2 id="metrics-title">Helping local communities <br><span class="text-primary">reinvent themselves</span></h2>
+            <p>We built Nexcent through years of listening closely to organizers, treasurers, and community leaders who wanted dependable software without the clutter.</p>
+          </div>
+          <div class="metrics-grid">
+            <div class="metric-card">
+              <div class="metric-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+              </div>
+              <div>
+                <p class="metric-value" data-count-target="2245341">0</p>
+                <p class="metric-label">Members</p>
+              </div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline><polyline points="16 7 22 7 22 13"></polyline></svg>
+              </div>
+              <div>
+                <p class="metric-value" data-count-target="46328">0</p>
+                <p class="metric-label">Clubs</p>
+              </div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+              </div>
+              <div>
+                <p class="metric-value" data-count-target="828867">0</p>
+                <p class="metric-label">Event Bookings</p>
+              </div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"></rect><line x1="2" y1="10" x2="22" y2="10"></line></svg>
+              </div>
+              <div>
+                <p class="metric-value" data-count-target="1926436">0</p>
+                <p class="metric-label">Payments</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature Split 2 -->
+    <section class="section reveal" id="mobile-experience" aria-labelledby="feature-two-title">
+      <div class="container">
+        <div class="split split--reverse">
+          <div class="split-media">
+            <img src="assets/images/feature-mobile.png" alt="Community manager reviewing live membership analytics on a smartphone" width="500" height="500" loading="lazy">
+          </div>
+          <div class="split-content">
+            <span class="eyebrow">Mobile Experience</span>
+            <h2 id="feature-two-title">Designed for real-time decisions on any screen</h2>
+            <p>
+              Whether you are checking in attendees at a live event or reviewing quarterly renewal revenue between meetings, Nexcent keeps your essential metrics crisp, responsive, and easy to act on from desktop or mobile.
+            </p>
+            <ul class="check-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Fast, responsive interface built for phones, tablets, and desktops</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>One-tap dark and light mode for comfortable viewing anywhere</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Instant event attendance snapshots and revenue summaries</span>
+              </li>
+            </ul>
+            <div class="split-actions">
+              <a href="contact.html" class="btn btn--primary">Start a Conversation</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonial Carousel -->
+    <section class="section section--compact reveal" id="testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 40px;">
+          <span class="eyebrow">Testimonials</span>
+          <h2 class="section-title" id="testimonials-title">Voices from our community leaders</h2>
+        </div>
+
+        <div class="testimonial-card" id="testimonial-card">
+          <div class="testimonial-avatar-wrap">
+            <div class="testimonial-avatar-glow" aria-hidden="true"></div>
+            <img id="testimonial-avatar" class="testimonial-avatar" src="assets/images/avatar-sarah.jpg" alt="Sarah Jenkins, Operations Director" width="220" height="220">
+          </div>
+
+          <div class="testimonial-content">
+            <svg class="testimonial-quote-mark" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+            </svg>
+            <div class="testimonial-body">
+              <blockquote class="testimonial-quote" id="testimonial-quote">
+                “Nexcent has completely transformed how we manage our organization. The automated workflows and seamless member onboarding have saved our team hundreds of administrative hours this year alone. It’s an indispensable tool for any growing community.”
+              </blockquote>
+              <div class="testimonial-meta">
+                <div>
+                  <p class="testimonial-author" id="testimonial-author">Sarah Jenkins</p>
+                  <p class="testimonial-role" id="testimonial-role">Operations Director, Global Community Network</p>
+                </div>
+                <a href="contact.html" class="feature-card-link" style="padding-top: 0;">Partner with us →</a>
+              </div>
+            </div>
+
+            <div class="testimonial-nav">
+              <div class="slider-dots" id="testimonial-dots" role="tablist" aria-label="Choose testimonial"></div>
+              <div class="testimonial-controls">
+                <button type="button" class="slider-arrow" id="testimonial-prev" aria-label="Previous testimonial">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                </button>
+                <button type="button" class="slider-arrow" id="testimonial-next" aria-label="Next testimonial">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-progress is-running" id="testimonial-progress" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Insights / Blog Section -->
+    <section class="section reveal" id="insights" aria-labelledby="insights-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Insights</span>
+          <h2 class="section-title" id="insights-title">Perspectives for modern membership leaders</h2>
+          <p class="section-subtitle">Actionable guides on building member trust, sharpening retention analytics, and designing standout community experiences.</p>
+        </div>
+
+        <div class="blog-grid">
+          <article class="blog-card">
+            <div class="blog-image-wrap">
+              <img src="assets/images/insight-security.jpg" alt="Modern architecture with a glowing digital security shield" width="600" height="400" loading="lazy">
+            </div>
+            <div class="blog-overlay">
+              <span class="blog-tag">Security</span>
+              <h3>The Architecture of Trust: Elevating Your Safeguarding Standards</h3>
+              <p class="blog-meta">5 min read · By Suriya Kumar</p>
+              <button type="button" class="blog-read-btn" data-open-article="trust">Read the insights →</button>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-image-wrap">
+              <img src="assets/images/insight-analytics.jpg" alt="Glassmorphism analytics dashboard displaying growth trends" width="600" height="400" loading="lazy">
+            </div>
+            <div class="blog-overlay">
+              <span class="blog-tag">Analytics</span>
+              <h3>Mastering Membership Growth with Data-Driven Precision</h3>
+              <p class="blog-meta">6 min read · By Suriya Kumar</p>
+              <button type="button" class="blog-read-btn" data-open-article="growth">Read the insights →</button>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-image-wrap">
+              <img src="assets/images/insight-strategy.jpg" alt="Leadership team discussing community growth strategy in a boardroom" width="600" height="400" loading="lazy">
+            </div>
+            <div class="blog-overlay">
+              <span class="blog-tag">Strategy</span>
+              <h3>Building a Premium Community Experience: A Blueprint for Excellence</h3>
+              <p class="blog-meta">4 min read · By Suriya Kumar</p>
+              <button type="button" class="blog-read-btn" data-open-article="blueprint">Read the insights →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion Section -->
+    <section class="section section--surface reveal" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">FAQ</span>
+          <h2 class="section-title" id="faq-title">Frequently asked questions</h2>
+          <p class="section-subtitle">Quick answers about getting started with Nexcent, managing members, and customizing the platform.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-question" aria-expanded="true">
+              <span>How quickly can our organization get started?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" style="max-height: 240px;">
+              <div class="faq-answer-inner">
+                Most teams set up their workspace structure, membership tiers, and onboarding reminders in under an hour. Because the interface is clean and self-explanatory, staff require minimal training before welcoming members.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Can Nexcent support multiple chapters or local clubs?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Yes. Nexcent is designed for both single clubs and multi-chapter national associations. Organizers can view organization-wide metrics while giving local chapter leads focused access to their own members and events.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Is this frontend fully built without frameworks?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Yes. This edition of Nexcent by Suriya Kumar is crafted purely with semantic HTML5, modern CSS3, and Vanilla JavaScript (ES6+). There is no React, Next.js, Tailwind, Bootstrap, or build step required—simply open it or deploy it anywhere static files are hosted.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Can I customize colors, branding, and content easily?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                All color tokens, typography, spacing, and shadows are defined as CSS custom properties at the top of <code>css/style.css</code>, making rebranding effortless while keeping light and dark themes synchronized automatically.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing CTA Banner -->
+    <section class="section reveal" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-banner">
+          <h2 id="cta-title">Ready to elevate your community experience?</h2>
+          <p>Explore how Nexcent helps organizations streamline renewals, empower chapters, and keep every member engaged.</p>
+          <div class="cta-banner-actions">
+            <a href="contact.html#demo" class="btn btn--primary btn--lg">
+              Get a Demo
+              <svg class="arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="about.html" class="btn btn--secondary btn--lg">About the Creator</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="footer-brand" aria-label="Nexcent home">
+            <img src="assets/icons/logo-white.svg" alt="Nexcent light logo" width="34" height="30">
+            <span>Nexcent</span>
+          </a>
+          <p class="footer-copy">
+            Modern membership management rebuilt in pure HTML5, CSS3, and Vanilla JavaScript by <strong>Suriya Kumar</strong>.
+          </p>
+          <div class="social-links" aria-label="Social media links">
+            <a href="mailto:kumarsuriya2006@gmail.com" class="social-link" aria-label="Email Suriya Kumar at kumarsuriya2006@gmail.com" title="Email: kumarsuriya2006@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+            </a>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub (replace with your profile URL)" title="GitHub">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+            </a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn (replace with your profile URL)" title="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+            <a href="https://x.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="X (replace with your profile URL)" title="X / Twitter">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Navigation</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#services">Solutions</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#insights">Insights</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Company</h2>
+          <ul class="footer-links">
+            <li><a href="about.html">About Suriya Kumar</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="contact.html#demo">Request a Demo</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="index.html#impact">Platform Impact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Stay up to date</h2>
+          <p style="font-size: 0.9rem; color: var(--color-footer-muted);">
+            Receive product updates, design notes, and membership best practices.
+          </p>
+          <form class="newsletter-form" data-newsletter-form novalidate>
+            <div class="newsletter-group">
+              <label for="footer-email-home" class="sr-only">Email address</label>
+              <input id="footer-email-home" type="email" placeholder="Your email address" required autocomplete="email">
+              <button type="submit" class="newsletter-submit" aria-label="Subscribe to newsletter">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" width="18" height="18"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+              </button>
+            </div>
+            <p class="newsletter-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 <strong>Suriya Kumar</strong>. All rights reserved.</p>
+        <p>Crafted with HTML5, CSS3 &amp; Vanilla JavaScript.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Auth Modal (Login / Sign Up) -->
+  <div class="modal-backdrop" id="auth-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close dialog">✕</button>
+      <h2 id="auth-modal-title" style="font-size: 1.5rem; margin-bottom: 6px;">Welcome to Nexcent</h2>
+      <p style="color: var(--color-text-secondary); font-size: 0.92rem; margin-bottom: 20px;">Demo interactive authentication form (client-side validation only).</p>
+
+      <div class="modal-tabs" role="tablist">
+        <button type="button" class="modal-tab is-active" data-auth-tab="login" role="tab" aria-selected="true">Login</button>
+        <button type="button" class="modal-tab" data-auth-tab="signup" role="tab" aria-selected="false">Create Account</button>
+      </div>
+
+      <form id="auth-form" novalidate>
+        <div class="form-group" id="auth-name-group" style="display: none;">
+          <label for="auth-name">Full Name</label>
+          <input type="text" id="auth-name" class="form-control" placeholder="Your full name">
+          <span class="field-error">Please enter your full name.</span>
+        </div>
+
+        <div class="form-group">
+          <label for="auth-email">Email Address</label>
+          <input type="email" id="auth-email" class="form-control" placeholder="you@example.com" required>
+          <span class="field-error">Please enter a valid email address.</span>
+        </div>
+
+        <div class="form-group">
+          <label for="auth-password">Password</label>
+          <input type="password" id="auth-password" class="form-control" placeholder="Minimum 6 characters" required>
+          <span class="field-error">Password must be at least 6 characters long.</span>
+        </div>
+
+        <button type="submit" class="btn btn--primary btn--full" id="auth-submit-btn">Login to Demo</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Article Reader Modal -->
+  <div class="modal-backdrop" id="article-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="article-modal-title">
+    <div class="modal-dialog modal-dialog--wide">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close article">✕</button>
+      <img id="article-modal-image" class="article-modal-image" src="assets/images/insight-security.jpg" alt="">
+      <span class="eyebrow" id="article-modal-tag">Security</span>
+      <h2 id="article-modal-title" style="font-size: 1.65rem;"></h2>
+      <p id="article-modal-meta" style="margin-top: 8px; font-size: 0.88rem; color: var(--color-text-muted);"></p>
+      <div id="article-modal-body" class="article-modal-body"></div>
+      <div class="article-modal-footer">
+        <span style="font-size: 0.88rem; color: var(--color-text-muted);">Written by <strong>Suriya Kumar</strong></span>
+        <button type="button" class="btn btn--secondary btn--sm" id="copy-article-btn">Copy Summary Link</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" width="20" height="20"><polyline points="18 15 12 9 6 15"></polyline></svg>
+  </button>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

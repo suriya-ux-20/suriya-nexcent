@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Suriya Kumar to request a Nexcent demo, ask questions about membership automation, or discuss a custom web project.">
+  <meta name="author" content="Suriya Kumar">
+  <meta name="theme-color" content="#2e9e44">
+  <title>Contact — Suriya Kumar | Nexcent</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Nexcent home">
+        <img src="assets/icons/logo.svg" alt="Nexcent logo by Suriya Kumar" width="34" height="30">
+        <span>Nexcent</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link">Home</a>
+
+        <div class="nav-dropdown" data-dropdown>
+          <button type="button" class="nav-dropdown-trigger" aria-expanded="false" aria-controls="solutions-menu-contact">
+            Solutions
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="nav-dropdown-menu" id="solutions-menu-contact" role="menu">
+            <a href="index.html#services" class="dropdown-item" role="menuitem">
+              <strong>Membership Organisations</strong>
+              <span>Automated renewals, tiers, and dues</span>
+            </a>
+            <a href="index.html#features" class="dropdown-item" role="menuitem">
+              <strong>Onboarding Workflows</strong>
+              <span>Seamless digital member registration</span>
+            </a>
+            <a href="index.html#insights" class="dropdown-item" role="menuitem">
+              <strong>Analytics &amp; Insights</strong>
+              <span>Real-time engagement and retention data</span>
+            </a>
+          </div>
+        </div>
+
+        <a href="index.html#features" class="nav-link">Features</a>
+        <a href="index.html#testimonials" class="nav-link">Testimonials</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link is-active">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch color theme" title="Toggle light/dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"></path>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+        <button type="button" class="btn btn--ghost btn--sm" data-open-auth="login">Login</button>
+        <button type="button" class="btn btn--primary btn--sm" data-open-auth="signup">Sign up</button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation menu">
+          <span class="menu-bars" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+    <div class="mobile-nav-panel">
+      <nav class="mobile-nav-links" aria-label="Mobile navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#services">Solutions</a>
+        <a href="index.html#features">Features</a>
+        <a href="index.html#testimonials">Testimonials</a>
+        <a href="index.html#insights">Insights</a>
+        <a href="index.html#faq">FAQ</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="is-active">Contact</a>
+      </nav>
+      <div class="mobile-nav-actions">
+        <button type="button" class="btn btn--secondary btn--full" data-open-auth="login">Login</button>
+        <button type="button" class="btn btn--primary btn--full" data-open-auth="signup">Sign up</button>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Contact</span>
+        <h1>Let’s build something <span class="text-primary">reliable together</span></h1>
+        <p>Have a question about Nexcent or want to request a personalized walkthrough? Send a message below and we will get back to you promptly.</p>
+      </div>
+    </section>
+
+    <!-- Contact Layout -->
+    <section class="section reveal" id="demo">
+      <div class="container">
+        <div class="contact-layout">
+          <div>
+            <span class="eyebrow">Reach Out</span>
+            <h2 class="section-title">Connect with Suriya Kumar</h2>
+            <p style="margin-top: 14px; color: var(--color-text-secondary); line-height: 1.75;">
+              Fill out the form to send a message directly to <strong>kumarsuriya2006@gmail.com</strong>. Every submission is validated in real time and delivered via FormSubmit straight to Suriya Kumar’s inbox (no backend server required).
+            </p>
+
+            <div class="contact-info-list">
+              <div class="info-card">
+                <div class="info-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                </div>
+                <div>
+                  <h3>Email</h3>
+                  <a href="mailto:kumarsuriya2006@gmail.com">kumarsuriya2006@gmail.com</a>
+                  <p style="font-size: 0.8rem; color: var(--color-text-muted); margin-top: 2px;">Click to open your mail app or use the form</p>
+                </div>
+              </div>
+
+              <div class="info-card">
+                <div class="info-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                </div>
+                <div>
+                  <h3>Response Window</h3>
+                  <p>Monday – Friday, 9:00 AM – 6:00 PM IST</p>
+                </div>
+              </div>
+
+              <div class="info-card">
+                <div class="info-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </div>
+                <div>
+                  <h3>Availability</h3>
+                  <p>Remote-friendly · Worldwide collaboration</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-card">
+            <form id="contact-form" action="https://formsubmit.co/kumarsuriya2006@gmail.com" method="POST" novalidate>
+              <input type="hidden" name="_subject" value="New Inquiry from Nexcent Website">
+              <input type="hidden" name="_template" value="table">
+              <input type="hidden" name="_captcha" value="false">
+              <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display: none;" aria-hidden="true">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name">Full Name *</label>
+                  <input type="text" id="contact-name" name="name" class="form-control" placeholder="Your name" required>
+                  <span class="field-error">Please enter at least 2 characters for your name.</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-email">Email Address *</label>
+                  <input type="email" id="contact-email" name="email" class="form-control" placeholder="you@example.com" required>
+                  <span class="field-error">Please enter a valid email address.</span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-org">Organization</label>
+                  <input type="text" id="contact-org" name="organization" class="form-control" placeholder="Company or club name">
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-topic">Inquiry Topic *</label>
+                  <select id="contact-topic" name="topic" class="form-control" required>
+                    <option value="">Select a topic...</option>
+                    <option value="demo">Request a Platform Demo</option>
+                    <option value="membership">Membership Organisations</option>
+                    <option value="association">National Associations</option>
+                    <option value="clubs">Clubs &amp; Groups</option>
+                    <option value="general">General Inquiry</option>
+                  </select>
+                  <span class="field-error">Please select an inquiry topic.</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message *</label>
+                <textarea id="contact-message" name="message" class="form-control" maxlength="800" placeholder="Tell us about your community, goals, or question..." required></textarea>
+                <div class="form-meta-row">
+                  <span class="field-error" style="margin: 0;">Please write a message (at least 15 characters).</span>
+                  <span id="message-counter" style="margin-left: auto;">0 / 800</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="contact-consent" required>
+                  <span>I consent to sending this inquiry to Suriya Kumar (kumarsuriya2006@gmail.com) so he can reply to me. *</span>
+                </label>
+                <span class="field-error">Please confirm the checkbox before submitting.</span>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--lg btn--full" id="contact-submit-btn">Send Message</button>
+              <p id="contact-form-alert" class="newsletter-status" role="alert" aria-live="polite" style="margin-top: 12px; text-align: center;"></p>
+            </form>
+
+            <div class="form-success" id="contact-success" role="status" aria-live="polite">
+              <h3>Message sent!</h3>
+              <p id="contact-success-text">Thank you for reaching out. Your inquiry has been sent to kumarsuriya2006@gmail.com.</p>
+              <div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;">
+                <a id="contact-mailto-fallback" href="mailto:kumarsuriya2006@gmail.com" class="btn btn--primary" style="display: none;">Open in Email App</a>
+                <button type="button" class="btn btn--secondary" id="contact-reset-btn">Send Another Message</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="footer-brand" aria-label="Nexcent home">
+            <img src="assets/icons/logo-white.svg" alt="Nexcent light logo" width="34" height="30">
+            <span>Nexcent</span>
+          </a>
+          <p class="footer-copy">
+            Modern membership management rebuilt in pure HTML5, CSS3, and Vanilla JavaScript by <strong>Suriya Kumar</strong>.
+          </p>
+          <div class="social-links" aria-label="Social media links">
+            <a href="mailto:kumarsuriya2006@gmail.com" class="social-link" aria-label="Email Suriya Kumar at kumarsuriya2006@gmail.com" title="Email: kumarsuriya2006@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+            </a>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub" title="GitHub">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+            </a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn" title="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+            <a href="https://x.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="X" title="X / Twitter">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Navigation</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#services">Solutions</a></li>
+            <li><a href="index.html#features">Features</a></li>
+            <li><a href="index.html#testimonials">Testimonials</a></li>
+            <li><a href="index.html#insights">Insights</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Company</h2>
+          <ul class="footer-links">
+            <li><a href="about.html">About Suriya Kumar</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="contact.html#demo">Request a Demo</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+            <li><a href="index.html#impact">Platform Impact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Stay up to date</h2>
+          <p style="font-size: 0.9rem; color: var(--color-footer-muted);">
+            Receive product updates, design notes, and membership best practices.
+          </p>
+          <form class="newsletter-form" data-newsletter-form novalidate>
+            <div class="newsletter-group">
+              <label for="footer-email-contact" class="sr-only">Email address</label>
+              <input id="footer-email-contact" type="email" placeholder="Your email address" required autocomplete="email">
+              <button type="submit" class="newsletter-submit" aria-label="Subscribe to newsletter">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" width="18" height="18"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+              </button>
+            </div>
+            <p class="newsletter-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 <strong>Suriya Kumar</strong>. All rights reserved.</p>
+        <p>Crafted with HTML5, CSS3 &amp; Vanilla JavaScript.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Auth Modal -->
+  <div class="modal-backdrop" id="auth-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close dialog">✕</button>
+      <h2 id="auth-modal-title" style="font-size: 1.5rem; margin-bottom: 6px;">Welcome to Nexcent</h2>
+      <p style="color: var(--color-text-secondary); font-size: 0.92rem; margin-bottom: 20px;">Demo interactive authentication form (client-side validation only).</p>
+
+      <div class="modal-tabs" role="tablist">
+        <button type="button" class="modal-tab is-active" data-auth-tab="login" role="tab" aria-selected="true">Login</button>
+        <button type="button" class="modal-tab" data-auth-tab="signup" role="tab" aria-selected="false">Create Account</button>
+      </div>
+
+      <form id="auth-form" novalidate>
+        <div class="form-group" id="auth-name-group" style="display: none;">
+          <label for="auth-name">Full Name</label>
+          <input type="text" id="auth-name" class="form-control" placeholder="Your full name">
+          <span class="field-error">Please enter your full name.</span>
+        </div>
+
+        <div class="form-group">
+          <label for="auth-email">Email Address</label>
+          <input type="email" id="auth-email" class="form-control" placeholder="you@example.com" required>
+          <span class="field-error">Please enter a valid email address.</span>
+        </div>
+
+        <div class="form-group">
+          <label for="auth-password">Password</label>
+          <input type="password" id="auth-password" class="form-control" placeholder="Minimum 6 characters" required>
+          <span class="field-error">Password must be at least 6 characters long.</span>
+        </div>
+
+        <button type="submit" class="btn btn--primary btn--full" id="auth-submit-btn">Login to Demo</button>
+      </form>
+    </div>
+  </div>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" width="20" height="20"><polyline points="18 15 12 9 6 15"></polyline></svg>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
